@@ -1,6 +1,6 @@
 # retry_policy
 
-[![CI](https://github.com/Sayed-Shalan/retry_policy/actions/workflows/ci.yml/badge.svg)](https://github.com/Sayed-Shalan/retry_policy/actions/workflows/ci.yml)
+[![CI](https://github.com/Sayed-Shalan/retry_policy/workflows/CI/badge.svg)](https://github.com/Sayed-Shalan/retry_policy/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 Retry async operations with exponential backoff, jitter and clear stopping
