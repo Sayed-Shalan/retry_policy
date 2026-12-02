@@ -1,0 +1,17 @@
+name: retry_policy
+description: Retry and backoff policies for Dart with exponential delay, jitter, retry conditions and a testable clock-free design.
+version: 0.1.0
+repository: https://github.com/Sayed-Shalan/retry_policy
+issue_tracker: https://github.com/Sayed-Shalan/retry_policy/issues
+topics:
+  - retry
+  - backoff
+  - resilience
+  - async
+
+environment:
+  sdk: ^3.4.0
+
+dev_dependencies:
+  lints: ^5.0.0
+  test: ^1.25.0
